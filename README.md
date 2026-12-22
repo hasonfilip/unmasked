@@ -48,5 +48,4 @@ used under The Pandemonium Institute's Community Created Content Policy. Refresh
 
 Unofficial fan project, not affiliated with or endorsed by The Pandemonium Institute.
 Blood on the Clocktower, its characters, names, ability text and artwork belong to
-The Pandemonium Institute. Non-commercial; please keep it that way. The Community Created Content
-logo is TPI's, shown as their [policy](https://bloodontheclocktower.com/pages/community-created-content-policy) asks.
+The Pandemonium Institute. Non-commercial; please keep it that way.
