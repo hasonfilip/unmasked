@@ -78,12 +78,28 @@ function notFound(res) {
   res.end('Not found');
 }
 
+// Optional mount point, e.g. BASE_PATH=/guess-who serves the game at /guess-who/.
+const BASE = (process.env.BASE_PATH || '').replace(/\/+$/, '');
+// Path inside the app, or null when the request is outside BASE_PATH.
+function appPath(url) {
+  const { pathname } = new URL(url, 'http://x');
+  if (!BASE) return pathname;
+  if (pathname.startsWith(BASE + '/')) return pathname.slice(BASE.length);
+  return null;
+}
+
 const server = createServer((req, res) => {
   if (req.method !== 'GET' && req.method !== 'HEAD') {
     res.writeHead(405, { allow: 'GET, HEAD' });
     return res.end();
   }
-  const { pathname } = new URL(req.url, 'http://x');
+  if (BASE && new URL(req.url, 'http://x').pathname === BASE) {
+    // relative asset URLs need the trailing slash
+    res.writeHead(301, { location: BASE + '/' });
+    return res.end();
+  }
+  const pathname = appPath(req.url);
+  if (pathname === null) return notFound(res);
   if (pathname === '/data/roles.json') {
     res.writeHead(200, { 'content-type': MIME['.json'], 'cache-control': 'no-cache' });
     return res.end(req.method === 'HEAD' ? undefined : rolesJson);
@@ -98,8 +114,7 @@ const server = createServer((req, res) => {
 const wss = new WebSocketServer({ noServer: true, maxPayload: 8 * 1024 });
 
 server.on('upgrade', (req, socket, head) => {
-  const { pathname } = new URL(req.url, 'http://x');
-  if (pathname !== '/ws') return socket.destroy();
+  if (appPath(req.url) !== '/ws') return socket.destroy();
   wss.handleUpgrade(req, socket, head, (ws) => wss.emit('connection', ws, req));
 });
 
@@ -122,7 +137,7 @@ const heartbeat = setInterval(() => {
 }, 30_000);
 heartbeat.unref();
 
-server.listen(PORT, () => console.log(`unmasked on http://localhost:${PORT} (${roles.length} roles)`));
+server.listen(PORT, () => console.log(`unmasked on http://localhost:${PORT}${BASE}/ (${roles.length} roles)`));
 
 for (const sig of ['SIGINT', 'SIGTERM']) {
   process.on(sig, () => {

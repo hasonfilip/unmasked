@@ -123,7 +123,9 @@ function ansBadge(v) {
 
 function connect() {
   if (MOCK) return;
-  const ws = new WebSocket(`${location.protocol === 'https:' ? 'wss' : 'ws'}://${location.host}/ws`);
+  const wsUrl = new URL('ws', location.href); // relative, so the game also works under a sub-path
+  wsUrl.protocol = location.protocol === 'https:' ? 'wss:' : 'ws:'; wsUrl.hash = ''; wsUrl.search = '';
+  const ws = new WebSocket(wsUrl);
   S.ws = ws;
   ws.onopen = () => {
     S.backoff = 500;
@@ -987,7 +989,7 @@ window.addEventListener('hashchange', () => { if (!S.snap) renderHome(); });
 
 async function loadRoles() {
   try {
-    const r = await fetch('/data/roles.json');
+    const r = await fetch('data/roles.json');
     if (!r.ok) throw new Error(r.status);
     for (const x of await r.json()) S.roles.set(x.id, x);
   } catch (err) {

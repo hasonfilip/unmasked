@@ -31,4 +31,8 @@ home machine on your own domain without opening ports.
 
 The game is also reachable on the host itself at `localhost:8080`.
 
+To serve it under a sub-path such as `example.com/guess-who`, set `BASE_PATH=/guess-who` in
+`.env` and give the tunnel's public hostname the path `guess-who`. Plain `docker run` takes
+`-e BASE_PATH=/guess-who`.
+
 Update with `git pull && docker compose up -d --build`. Running games are lost on restart.

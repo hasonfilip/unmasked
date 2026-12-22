@@ -28,7 +28,7 @@ Rules in detail: [docs/design.md](docs/design.md). Client–server messages: [do
 
 ```sh
 npm install
-npm start        # http://localhost:8080 (PORT to change)
+npm start        # http://localhost:8080 (PORT, BASE_PATH=/sub-path to change)
 npm test
 ```
 
