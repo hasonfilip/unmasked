@@ -1,0 +1,11 @@
+node_modules
+.git
+test
+docs
+scripts
+*.md
+Dockerfile
+.dockerignore
+.env
+.env.example
+compose.yaml

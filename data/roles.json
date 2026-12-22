@@ -1,0 +1,1106 @@
+[
+  {
+    "id": "chef",
+    "name": "Chef",
+    "team": "townsfolk",
+    "edition": "tb",
+    "ability": "You start knowing how many pairs of evil players there are.",
+    "icon": "icons/chef.webp"
+  },
+  {
+    "id": "empath",
+    "name": "Empath",
+    "team": "townsfolk",
+    "edition": "tb",
+    "ability": "Each night, you learn how many of your 2 alive neighbors are evil.",
+    "icon": "icons/empath.webp"
+  },
+  {
+    "id": "fortuneteller",
+    "name": "Fortune Teller",
+    "team": "townsfolk",
+    "edition": "tb",
+    "ability": "Each night, choose 2 players: you learn if either is a Demon. There is a good player that registers as a Demon to you.",
+    "icon": "icons/fortuneteller.webp"
+  },
+  {
+    "id": "investigator",
+    "name": "Investigator",
+    "team": "townsfolk",
+    "edition": "tb",
+    "ability": "You start knowing that 1 of 2 players is a particular Minion.",
+    "icon": "icons/investigator.webp"
+  },
+  {
+    "id": "librarian",
+    "name": "Librarian",
+    "team": "townsfolk",
+    "edition": "tb",
+    "ability": "You start knowing that 1 of 2 players is a particular Outsider. (Or that zero are in play.)",
+    "icon": "icons/librarian.webp"
+  },
+  {
+    "id": "mayor",
+    "name": "Mayor",
+    "team": "townsfolk",
+    "edition": "tb",
+    "ability": "If only 3 players live & no execution occurs, your team wins. If you die at night, another player might die instead.",
+    "icon": "icons/mayor.webp"
+  },
+  {
+    "id": "monk",
+    "name": "Monk",
+    "team": "townsfolk",
+    "edition": "tb",
+    "ability": "Each night*, choose a player (not yourself): they are safe from the Demon tonight.",
+    "icon": "icons/monk.webp"
+  },
+  {
+    "id": "ravenkeeper",
+    "name": "Ravenkeeper",
+    "team": "townsfolk",
+    "edition": "tb",
+    "ability": "If you die at night, you are woken to choose a player: you learn their character.",
+    "icon": "icons/ravenkeeper.webp"
+  },
+  {
+    "id": "slayer",
+    "name": "Slayer",
+    "team": "townsfolk",
+    "edition": "tb",
+    "ability": "Once per game, during the day, publicly choose a player: if they are the Demon, they die.",
+    "icon": "icons/slayer.webp"
+  },
+  {
+    "id": "soldier",
+    "name": "Soldier",
+    "team": "townsfolk",
+    "edition": "tb",
+    "ability": "You are safe from the Demon.",
+    "icon": "icons/soldier.webp"
+  },
+  {
+    "id": "undertaker",
+    "name": "Undertaker",
+    "team": "townsfolk",
+    "edition": "tb",
+    "ability": "Each night*, you learn which character died by execution today.",
+    "icon": "icons/undertaker.webp"
+  },
+  {
+    "id": "virgin",
+    "name": "Virgin",
+    "team": "townsfolk",
+    "edition": "tb",
+    "ability": "The 1st time you are nominated, if the nominator is a Townsfolk, they are executed immediately.",
+    "icon": "icons/virgin.webp"
+  },
+  {
+    "id": "washerwoman",
+    "name": "Washerwoman",
+    "team": "townsfolk",
+    "edition": "tb",
+    "ability": "You start knowing that 1 of 2 players is a particular Townsfolk.",
+    "icon": "icons/washerwoman.webp"
+  },
+  {
+    "id": "butler",
+    "name": "Butler",
+    "team": "outsider",
+    "edition": "tb",
+    "ability": "Each night, choose a player (not yourself): tomorrow, you may only vote if they are voting too.",
+    "icon": "icons/butler.webp"
+  },
+  {
+    "id": "drunk",
+    "name": "Drunk",
+    "team": "outsider",
+    "edition": "tb",
+    "ability": "You do not know you are the Drunk. You think you are a Townsfolk character, but you are not.",
+    "icon": "icons/drunk.webp"
+  },
+  {
+    "id": "recluse",
+    "name": "Recluse",
+    "team": "outsider",
+    "edition": "tb",
+    "ability": "You might register as evil & as a Minion or Demon, even if dead.",
+    "icon": "icons/recluse.webp"
+  },
+  {
+    "id": "saint",
+    "name": "Saint",
+    "team": "outsider",
+    "edition": "tb",
+    "ability": "If you die by execution, your team loses.",
+    "icon": "icons/saint.webp"
+  },
+  {
+    "id": "baron",
+    "name": "Baron",
+    "team": "minion",
+    "edition": "tb",
+    "ability": "There are extra Outsiders in play. [+2 Outsiders]",
+    "icon": "icons/baron.webp"
+  },
+  {
+    "id": "poisoner",
+    "name": "Poisoner",
+    "team": "minion",
+    "edition": "tb",
+    "ability": "Each night, choose a player: they are poisoned tonight and tomorrow day.",
+    "icon": "icons/poisoner.webp"
+  },
+  {
+    "id": "scarletwoman",
+    "name": "Scarlet Woman",
+    "team": "minion",
+    "edition": "tb",
+    "ability": "If there are 5 or more players alive & the Demon dies, you become the Demon. (Travellers don't count.)",
+    "icon": "icons/scarletwoman.webp"
+  },
+  {
+    "id": "spy",
+    "name": "Spy",
+    "team": "minion",
+    "edition": "tb",
+    "ability": "Each night, you see the Grimoire. You might register as good & as a Townsfolk or Outsider, even if dead.",
+    "icon": "icons/spy.webp"
+  },
+  {
+    "id": "imp",
+    "name": "Imp",
+    "team": "demon",
+    "edition": "tb",
+    "ability": "Each night*, choose a player: they die. If you kill yourself this way, a Minion becomes the Imp.",
+    "icon": "icons/imp.webp"
+  },
+  {
+    "id": "chambermaid",
+    "name": "Chambermaid",
+    "team": "townsfolk",
+    "edition": "bmr",
+    "ability": "Each night, choose 2 alive players (not yourself): you learn how many woke tonight due to their ability.",
+    "icon": "icons/chambermaid.webp"
+  },
+  {
+    "id": "courtier",
+    "name": "Courtier",
+    "team": "townsfolk",
+    "edition": "bmr",
+    "ability": "Once per game, at night, choose a character: they are drunk for 3 nights & 3 days.",
+    "icon": "icons/courtier.webp"
+  },
+  {
+    "id": "exorcist",
+    "name": "Exorcist",
+    "team": "townsfolk",
+    "edition": "bmr",
+    "ability": "Each night*, choose a player (different to last night): the Demon, if chosen, learns who you are then doesn't wake tonight.",
+    "icon": "icons/exorcist.webp"
+  },
+  {
+    "id": "fool",
+    "name": "Fool",
+    "team": "townsfolk",
+    "edition": "bmr",
+    "ability": "The 1st time you die, you don't.",
+    "icon": "icons/fool.webp"
+  },
+  {
+    "id": "gambler",
+    "name": "Gambler",
+    "team": "townsfolk",
+    "edition": "bmr",
+    "ability": "Each night*, choose a player & guess their character: if you guess wrong, you die.",
+    "icon": "icons/gambler.webp"
+  },
+  {
+    "id": "gossip",
+    "name": "Gossip",
+    "team": "townsfolk",
+    "edition": "bmr",
+    "ability": "Each day, you may make a public statement. Tonight, if it was true, a player dies.",
+    "icon": "icons/gossip.webp"
+  },
+  {
+    "id": "grandmother",
+    "name": "Grandmother",
+    "team": "townsfolk",
+    "edition": "bmr",
+    "ability": "You start knowing a good player & their character. If the Demon kills them, you die too.",
+    "icon": "icons/grandmother.webp"
+  },
+  {
+    "id": "innkeeper",
+    "name": "Innkeeper",
+    "team": "townsfolk",
+    "edition": "bmr",
+    "ability": "Each night*, choose 2 players: they can't die tonight, but 1 is drunk until dusk.",
+    "icon": "icons/innkeeper.webp"
+  },
+  {
+    "id": "minstrel",
+    "name": "Minstrel",
+    "team": "townsfolk",
+    "edition": "bmr",
+    "ability": "When a Minion dies by execution, all other players (except Travellers) are drunk until dusk tomorrow.",
+    "icon": "icons/minstrel.webp"
+  },
+  {
+    "id": "pacifist",
+    "name": "Pacifist",
+    "team": "townsfolk",
+    "edition": "bmr",
+    "ability": "Executed good players might not die.",
+    "icon": "icons/pacifist.webp"
+  },
+  {
+    "id": "professor",
+    "name": "Professor",
+    "team": "townsfolk",
+    "edition": "bmr",
+    "ability": "Once per game, at night*, choose a dead player: if they are a Townsfolk, they are resurrected.",
+    "icon": "icons/professor.webp"
+  },
+  {
+    "id": "sailor",
+    "name": "Sailor",
+    "team": "townsfolk",
+    "edition": "bmr",
+    "ability": "Each night, choose an alive player: either you or they are drunk until dusk. You can't die.",
+    "icon": "icons/sailor.webp"
+  },
+  {
+    "id": "tealady",
+    "name": "Tea Lady",
+    "team": "townsfolk",
+    "edition": "bmr",
+    "ability": "If both your alive neighbors are good, they can't die.",
+    "icon": "icons/tealady.webp"
+  },
+  {
+    "id": "goon",
+    "name": "Goon",
+    "team": "outsider",
+    "edition": "bmr",
+    "ability": "Each night, the 1st player to choose you with their ability is drunk until dusk. You become their alignment.",
+    "icon": "icons/goon.webp"
+  },
+  {
+    "id": "lunatic",
+    "name": "Lunatic",
+    "team": "outsider",
+    "edition": "bmr",
+    "ability": "You think you are a Demon, but you are not. The Demon knows who you are & who you choose at night.",
+    "icon": "icons/lunatic.webp"
+  },
+  {
+    "id": "moonchild",
+    "name": "Moonchild",
+    "team": "outsider",
+    "edition": "bmr",
+    "ability": "When you learn that you died, publicly choose 1 alive player. Tonight, if it was a good player, they die.",
+    "icon": "icons/moonchild.webp"
+  },
+  {
+    "id": "tinker",
+    "name": "Tinker",
+    "team": "outsider",
+    "edition": "bmr",
+    "ability": "You might die at any time.",
+    "icon": "icons/tinker.webp"
+  },
+  {
+    "id": "assassin",
+    "name": "Assassin",
+    "team": "minion",
+    "edition": "bmr",
+    "ability": "Once per game, at night*, choose a player: they die, even if for some reason they could not.",
+    "icon": "icons/assassin.webp"
+  },
+  {
+    "id": "devilsadvocate",
+    "name": "Devil's Advocate",
+    "team": "minion",
+    "edition": "bmr",
+    "ability": "Each night, choose a living player (different to last night): if executed tomorrow, they don't die.",
+    "icon": "icons/devilsadvocate.webp"
+  },
+  {
+    "id": "godfather",
+    "name": "Godfather",
+    "team": "minion",
+    "edition": "bmr",
+    "ability": "You start knowing which Outsiders are in play. If 1 died today, choose a player tonight: they die. [-1 or +1 Outsider]",
+    "icon": "icons/godfather.webp"
+  },
+  {
+    "id": "mastermind",
+    "name": "Mastermind",
+    "team": "minion",
+    "edition": "bmr",
+    "ability": "If the Demon dies by execution (ending the game), play for 1 more day. If a player is then executed, their team loses.",
+    "icon": "icons/mastermind.webp"
+  },
+  {
+    "id": "po",
+    "name": "Po",
+    "team": "demon",
+    "edition": "bmr",
+    "ability": "Each night*, you may choose a player: they die. If your last choice was no-one, choose 3 players tonight.",
+    "icon": "icons/po.webp"
+  },
+  {
+    "id": "pukka",
+    "name": "Pukka",
+    "team": "demon",
+    "edition": "bmr",
+    "ability": "Each night, choose a player: they are poisoned. The previously poisoned player dies then becomes healthy.",
+    "icon": "icons/pukka.webp"
+  },
+  {
+    "id": "shabaloth",
+    "name": "Shabaloth",
+    "team": "demon",
+    "edition": "bmr",
+    "ability": "Each night*, choose 2 players: they die. A dead player you chose last night might be regurgitated.",
+    "icon": "icons/shabaloth.webp"
+  },
+  {
+    "id": "zombuul",
+    "name": "Zombuul",
+    "team": "demon",
+    "edition": "bmr",
+    "ability": "Each night*, if no-one died today, choose a player: they die. The 1st time you die, you live but register as dead.",
+    "icon": "icons/zombuul.webp"
+  },
+  {
+    "id": "artist",
+    "name": "Artist",
+    "team": "townsfolk",
+    "edition": "snv",
+    "ability": "Once per game, during the day, privately ask the Storyteller any yes/no question.",
+    "icon": "icons/artist.webp"
+  },
+  {
+    "id": "clockmaker",
+    "name": "Clockmaker",
+    "team": "townsfolk",
+    "edition": "snv",
+    "ability": "You start knowing how many steps from the Demon to its nearest Minion.",
+    "icon": "icons/clockmaker.webp"
+  },
+  {
+    "id": "dreamer",
+    "name": "Dreamer",
+    "team": "townsfolk",
+    "edition": "snv",
+    "ability": "Each night, choose a player (not yourself or Travellers): you learn 1 good & 1 evil character, 1 of which is correct.",
+    "icon": "icons/dreamer.webp"
+  },
+  {
+    "id": "flowergirl",
+    "name": "Flowergirl",
+    "team": "townsfolk",
+    "edition": "snv",
+    "ability": "Each night*, you learn if a Demon voted today.",
+    "icon": "icons/flowergirl.webp"
+  },
+  {
+    "id": "juggler",
+    "name": "Juggler",
+    "team": "townsfolk",
+    "edition": "snv",
+    "ability": "On your 1st day, publicly guess up to 5 players' characters. That night, you learn how many you got correct.",
+    "icon": "icons/juggler.webp"
+  },
+  {
+    "id": "mathematician",
+    "name": "Mathematician",
+    "team": "townsfolk",
+    "edition": "snv",
+    "ability": "Each night, you learn how many players’ abilities worked abnormally (since dawn) due to another character's ability.",
+    "icon": "icons/mathematician.webp"
+  },
+  {
+    "id": "oracle",
+    "name": "Oracle",
+    "team": "townsfolk",
+    "edition": "snv",
+    "ability": "Each night*, you learn how many dead players are evil.",
+    "icon": "icons/oracle.webp"
+  },
+  {
+    "id": "philosopher",
+    "name": "Philosopher",
+    "team": "townsfolk",
+    "edition": "snv",
+    "ability": "Once per game, at night, choose a good character: gain that ability. If this character is in play, they are drunk.",
+    "icon": "icons/philosopher.webp"
+  },
+  {
+    "id": "sage",
+    "name": "Sage",
+    "team": "townsfolk",
+    "edition": "snv",
+    "ability": "If the Demon kills you, you learn that it is 1 of 2 players.",
+    "icon": "icons/sage.webp"
+  },
+  {
+    "id": "savant",
+    "name": "Savant",
+    "team": "townsfolk",
+    "edition": "snv",
+    "ability": "Each day, you may visit the Storyteller to learn 2 things in private: 1 is true & 1 is false.",
+    "icon": "icons/savant.webp"
+  },
+  {
+    "id": "seamstress",
+    "name": "Seamstress",
+    "team": "townsfolk",
+    "edition": "snv",
+    "ability": "Once per game, at night, choose 2 players (not yourself): you learn if they are the same alignment.",
+    "icon": "icons/seamstress.webp"
+  },
+  {
+    "id": "snakecharmer",
+    "name": "Snake Charmer",
+    "team": "townsfolk",
+    "edition": "snv",
+    "ability": "Each night, choose an alive player: a chosen Demon swaps characters & alignments with you & is then poisoned.",
+    "icon": "icons/snakecharmer.webp"
+  },
+  {
+    "id": "towncrier",
+    "name": "Town Crier",
+    "team": "townsfolk",
+    "edition": "snv",
+    "ability": "Each night*, you learn if a Minion nominated today.",
+    "icon": "icons/towncrier.webp"
+  },
+  {
+    "id": "barber",
+    "name": "Barber",
+    "team": "outsider",
+    "edition": "snv",
+    "ability": "If you died today or tonight, the Demon may choose 2 players (not another Demon) to swap characters.",
+    "icon": "icons/barber.webp"
+  },
+  {
+    "id": "klutz",
+    "name": "Klutz",
+    "team": "outsider",
+    "edition": "snv",
+    "ability": "When you learn that you died, publicly choose 1 alive player: if they are evil, your team loses.",
+    "icon": "icons/klutz.webp"
+  },
+  {
+    "id": "mutant",
+    "name": "Mutant",
+    "team": "outsider",
+    "edition": "snv",
+    "ability": "If you are “mad” about being an Outsider, you might be executed.",
+    "icon": "icons/mutant.webp"
+  },
+  {
+    "id": "sweetheart",
+    "name": "Sweetheart",
+    "team": "outsider",
+    "edition": "snv",
+    "ability": "When you die, 1 player is drunk from now on.",
+    "icon": "icons/sweetheart.webp"
+  },
+  {
+    "id": "cerenovus",
+    "name": "Cerenovus",
+    "team": "minion",
+    "edition": "snv",
+    "ability": "Each night, choose a player & a good character: they are “mad” they are this character tomorrow, or might be executed.",
+    "icon": "icons/cerenovus.webp"
+  },
+  {
+    "id": "eviltwin",
+    "name": "Evil Twin",
+    "team": "minion",
+    "edition": "snv",
+    "ability": "You & an opposing player know each other. If the good player is executed, evil wins. Good can't win if you both live.",
+    "icon": "icons/eviltwin.webp"
+  },
+  {
+    "id": "pithag",
+    "name": "Pit-Hag",
+    "team": "minion",
+    "edition": "snv",
+    "ability": "Each night*, choose a player & a character they become (if not in play). If a Demon is made, deaths tonight are arbitrary.",
+    "icon": "icons/pithag.webp"
+  },
+  {
+    "id": "witch",
+    "name": "Witch",
+    "team": "minion",
+    "edition": "snv",
+    "ability": "Each night, choose a player: if they nominate tomorrow, they die. If just 3 players live, you lose this ability.",
+    "icon": "icons/witch.webp"
+  },
+  {
+    "id": "fanggu",
+    "name": "Fang Gu",
+    "team": "demon",
+    "edition": "snv",
+    "ability": "Each night*, choose a player: they die. The 1st Outsider this kills becomes an evil Fang Gu & you die instead. [+1 Outsider]",
+    "icon": "icons/fanggu.webp"
+  },
+  {
+    "id": "nodashii",
+    "name": "No Dashii",
+    "team": "demon",
+    "edition": "snv",
+    "ability": "Each night*, choose a player: they die. Your 2 Townsfolk neighbors are poisoned.",
+    "icon": "icons/nodashii.webp"
+  },
+  {
+    "id": "vigormortis",
+    "name": "Vigormortis",
+    "team": "demon",
+    "edition": "snv",
+    "ability": "Each night*, choose a player: they die. Minions you kill keep their ability & poison 1 Townsfolk neighbor. [-1 Outsider]",
+    "icon": "icons/vigormortis.webp"
+  },
+  {
+    "id": "vortox",
+    "name": "Vortox",
+    "team": "demon",
+    "edition": "snv",
+    "ability": "Each night*, choose a player: they die. Townsfolk abilities yield false info. Each day, if no-one is executed, evil wins.",
+    "icon": "icons/vortox.webp"
+  },
+  {
+    "id": "acrobat",
+    "name": "Acrobat",
+    "team": "townsfolk",
+    "edition": "exp",
+    "ability": "Each night*, choose a player: if they are or become drunk or poisoned tonight, you die.",
+    "icon": "icons/acrobat.webp"
+  },
+  {
+    "id": "alchemist",
+    "name": "Alchemist",
+    "team": "townsfolk",
+    "edition": "exp",
+    "ability": "You have a Minion ability. When using this, the Storyteller may prompt you to choose differently.",
+    "icon": "icons/alchemist.webp"
+  },
+  {
+    "id": "alsaahir",
+    "name": "Alsaahir",
+    "team": "townsfolk",
+    "edition": "exp",
+    "ability": "Each day, if you publicly guess which players are Minion(s) and which are Demon(s), good wins.",
+    "icon": "icons/alsaahir.webp"
+  },
+  {
+    "id": "amnesiac",
+    "name": "Amnesiac",
+    "team": "townsfolk",
+    "edition": "exp",
+    "ability": "You do not know what your ability is. Each day, privately guess what it is: you learn how accurate you are.",
+    "icon": "icons/amnesiac.webp"
+  },
+  {
+    "id": "atheist",
+    "name": "Atheist",
+    "team": "townsfolk",
+    "edition": "exp",
+    "ability": "The Storyteller can break the game rules, and if executed, good wins, even if you are dead. [No evil characters]",
+    "icon": "icons/atheist.webp"
+  },
+  {
+    "id": "balloonist",
+    "name": "Balloonist",
+    "team": "townsfolk",
+    "edition": "exp",
+    "ability": "Each night, you learn a player of a different character type than last night. [+0 or +1 Outsider]",
+    "icon": "icons/balloonist.webp"
+  },
+  {
+    "id": "banshee",
+    "name": "Banshee",
+    "team": "townsfolk",
+    "edition": "exp",
+    "ability": "If the Demon kills you, all players learn this. From now on, you may nominate twice per day and vote twice per nomination.",
+    "icon": "icons/banshee.webp"
+  },
+  {
+    "id": "bountyhunter",
+    "name": "Bounty Hunter",
+    "team": "townsfolk",
+    "edition": "exp",
+    "ability": "You start knowing 1 evil player. If the player you know dies, you learn another evil player tonight. [1 Townsfolk is evil]",
+    "icon": "icons/bountyhunter.webp"
+  },
+  {
+    "id": "cannibal",
+    "name": "Cannibal",
+    "team": "townsfolk",
+    "edition": "exp",
+    "ability": "You have the ability of the recently killed executee. If they are evil, you are poisoned until a good player dies by execution.",
+    "icon": "icons/cannibal.webp"
+  },
+  {
+    "id": "choirboy",
+    "name": "Choirboy",
+    "team": "townsfolk",
+    "edition": "exp",
+    "ability": "If the Demon kills the King, you learn which player is the Demon. [+the King]",
+    "icon": "icons/choirboy.webp"
+  },
+  {
+    "id": "cultleader",
+    "name": "Cult Leader",
+    "team": "townsfolk",
+    "edition": "exp",
+    "ability": "Each night, you become the alignment of an alive neighbor. If all good players choose to join your cult, your team wins.",
+    "icon": "icons/cultleader.webp"
+  },
+  {
+    "id": "engineer",
+    "name": "Engineer",
+    "team": "townsfolk",
+    "edition": "exp",
+    "ability": "Once per game, at night, choose which Minions or which Demon is in play.",
+    "icon": "icons/engineer.webp"
+  },
+  {
+    "id": "farmer",
+    "name": "Farmer",
+    "team": "townsfolk",
+    "edition": "exp",
+    "ability": "When you die at night, an alive good player becomes a Farmer.",
+    "icon": "icons/farmer.webp"
+  },
+  {
+    "id": "fisherman",
+    "name": "Fisherman",
+    "team": "townsfolk",
+    "edition": "exp",
+    "ability": "Once per game, during the day, visit the Storyteller for some advice to help your team win.",
+    "icon": "icons/fisherman.webp"
+  },
+  {
+    "id": "general",
+    "name": "General",
+    "team": "townsfolk",
+    "edition": "exp",
+    "ability": "Each night, you learn which alignment the Storyteller believes is winning: good, evil, or neither.",
+    "icon": "icons/general.webp"
+  },
+  {
+    "id": "highpriestess",
+    "name": "High Priestess",
+    "team": "townsfolk",
+    "edition": "exp",
+    "ability": "Each night, learn which player the Storyteller believes you should talk to most.",
+    "icon": "icons/highpriestess.webp"
+  },
+  {
+    "id": "huntsman",
+    "name": "Huntsman",
+    "team": "townsfolk",
+    "edition": "exp",
+    "ability": "Once per game, at night, choose a living player: the Damsel, if chosen, becomes a not-in-play Townsfolk. [+the Damsel]",
+    "icon": "icons/huntsman.webp"
+  },
+  {
+    "id": "king",
+    "name": "King",
+    "team": "townsfolk",
+    "edition": "exp",
+    "ability": "Each night, if the dead equal or outnumber the living, you learn 1 alive character. The Demon knows you are the King.",
+    "icon": "icons/king.webp"
+  },
+  {
+    "id": "knight",
+    "name": "Knight",
+    "team": "townsfolk",
+    "edition": "exp",
+    "ability": "You start knowing 2 players that are not the Demon.",
+    "icon": "icons/knight.webp"
+  },
+  {
+    "id": "lycanthrope",
+    "name": "Lycanthrope",
+    "team": "townsfolk",
+    "edition": "exp",
+    "ability": "Each night*, choose an alive player. If good, they die & the Demon doesn’t kill tonight. One good player registers as evil.",
+    "icon": "icons/lycanthrope.webp"
+  },
+  {
+    "id": "magician",
+    "name": "Magician",
+    "team": "townsfolk",
+    "edition": "exp",
+    "ability": "The Demon thinks you are a Minion. Minions think you are a Demon.",
+    "icon": "icons/magician.webp"
+  },
+  {
+    "id": "nightwatchman",
+    "name": "Nightwatchman",
+    "team": "townsfolk",
+    "edition": "exp",
+    "ability": "Once per game, at night, choose a player: they learn you are the Nightwatchman.",
+    "icon": "icons/nightwatchman.webp"
+  },
+  {
+    "id": "noble",
+    "name": "Noble",
+    "team": "townsfolk",
+    "edition": "exp",
+    "ability": "You start knowing 3 players, 1 and only 1 of which is evil.",
+    "icon": "icons/noble.webp"
+  },
+  {
+    "id": "pixie",
+    "name": "Pixie",
+    "team": "townsfolk",
+    "edition": "exp",
+    "ability": "You start knowing 1 in-play Townsfolk. If you were mad that you were this character, you gain their ability when they die.",
+    "icon": "icons/pixie.webp"
+  },
+  {
+    "id": "poppygrower",
+    "name": "Poppy Grower",
+    "team": "townsfolk",
+    "edition": "exp",
+    "ability": "Minions & Demons do not know each other. If you die, they learn who each other are that night.",
+    "icon": "icons/poppygrower.webp"
+  },
+  {
+    "id": "preacher",
+    "name": "Preacher",
+    "team": "townsfolk",
+    "edition": "exp",
+    "ability": "Each night, choose a player: a Minion, if chosen, learns this. All chosen Minions have no ability.",
+    "icon": "icons/preacher.webp"
+  },
+  {
+    "id": "princess",
+    "name": "Princess",
+    "team": "townsfolk",
+    "edition": "exp",
+    "ability": "On your 1st day, if you nominated & executed a player, the Demon doesn't kill tonight.",
+    "icon": "icons/princess.webp"
+  },
+  {
+    "id": "shugenja",
+    "name": "Shugenja",
+    "team": "townsfolk",
+    "edition": "exp",
+    "ability": "You start knowing if your closest evil player is clockwise or anti-clockwise. If equidistant, this info is arbitrary.",
+    "icon": "icons/shugenja.webp"
+  },
+  {
+    "id": "steward",
+    "name": "Steward",
+    "team": "townsfolk",
+    "edition": "exp",
+    "ability": "You start knowing 1 good player.",
+    "icon": "icons/steward.webp"
+  },
+  {
+    "id": "villageidiot",
+    "name": "Village Idiot",
+    "team": "townsfolk",
+    "edition": "exp",
+    "ability": "Each night, choose a player: you learn their alignment. [+0 to +2 Village Idiots. 1 of the extras is drunk]",
+    "icon": "icons/villageidiot.webp"
+  },
+  {
+    "id": "damsel",
+    "name": "Damsel",
+    "team": "outsider",
+    "edition": "exp",
+    "ability": "All Minions know a Damsel is in play. If a Minion publicly guesses you (once), your team loses.",
+    "icon": "icons/damsel.webp"
+  },
+  {
+    "id": "golem",
+    "name": "Golem",
+    "team": "outsider",
+    "edition": "exp",
+    "ability": "You may only nominate once per game. When you do, if the nominee is not the Demon, they die.",
+    "icon": "icons/golem.webp"
+  },
+  {
+    "id": "hatter",
+    "name": "Hatter",
+    "team": "outsider",
+    "edition": "exp",
+    "ability": "If you died today or tonight, the Minion & Demon players may choose new Minion & Demon characters to be.",
+    "icon": "icons/hatter.webp"
+  },
+  {
+    "id": "heretic",
+    "name": "Heretic",
+    "team": "outsider",
+    "edition": "exp",
+    "ability": "Whoever wins, loses & whoever loses, wins, even if you are dead.",
+    "icon": "icons/heretic.webp"
+  },
+  {
+    "id": "hermit",
+    "name": "Hermit",
+    "team": "outsider",
+    "edition": "exp",
+    "ability": "You have all Outsider abilities. [-0 or -1 Outsider]",
+    "icon": "icons/hermit.webp"
+  },
+  {
+    "id": "ogre",
+    "name": "Ogre",
+    "team": "outsider",
+    "edition": "exp",
+    "ability": "On your 1st night, choose a player (not yourself): you become their alignment (you don't know which) even if drunk or poisoned.",
+    "icon": "icons/ogre.webp"
+  },
+  {
+    "id": "plaguedoctor",
+    "name": "Plague Doctor",
+    "team": "outsider",
+    "edition": "exp",
+    "ability": "When you die, the Storyteller gains a Minion ability.",
+    "icon": "icons/plaguedoctor.webp"
+  },
+  {
+    "id": "politician",
+    "name": "Politician",
+    "team": "outsider",
+    "edition": "exp",
+    "ability": "If you were the player most responsible for your team losing, you change alignment & win, even if dead.",
+    "icon": "icons/politician.webp"
+  },
+  {
+    "id": "puzzlemaster",
+    "name": "Puzzlemaster",
+    "team": "outsider",
+    "edition": "exp",
+    "ability": "1 player is drunk, even if you die. If you guess (once) who it is, learn the Demon player, but guess wrong & get false info.",
+    "icon": "icons/puzzlemaster.webp"
+  },
+  {
+    "id": "snitch",
+    "name": "Snitch",
+    "team": "outsider",
+    "edition": "exp",
+    "ability": "Each Minion gets 3 bluffs.",
+    "icon": "icons/snitch.webp"
+  },
+  {
+    "id": "zealot",
+    "name": "Zealot",
+    "team": "outsider",
+    "edition": "exp",
+    "ability": "If there are 5 or more players alive, you must vote for every nomination.",
+    "icon": "icons/zealot.webp"
+  },
+  {
+    "id": "boffin",
+    "name": "Boffin",
+    "team": "minion",
+    "edition": "exp",
+    "ability": "The Demon (even if drunk or poisoned) has a not-in-play good character’s ability. You both know which.",
+    "icon": "icons/boffin.webp"
+  },
+  {
+    "id": "boomdandy",
+    "name": "Boomdandy",
+    "team": "minion",
+    "edition": "exp",
+    "ability": "If you are executed, all but 3 players die. After a 10 to 1 countdown, the player with the most players pointing at them, dies.",
+    "icon": "icons/boomdandy.webp"
+  },
+  {
+    "id": "fearmonger",
+    "name": "Fearmonger",
+    "team": "minion",
+    "edition": "exp",
+    "ability": "Each night, choose a player: if you nominate & execute them, their team loses. All players know if you choose a new player.",
+    "icon": "icons/fearmonger.webp"
+  },
+  {
+    "id": "goblin",
+    "name": "Goblin",
+    "team": "minion",
+    "edition": "exp",
+    "ability": "If you publicly claim to be the Goblin when nominated & are executed that day, your team wins.",
+    "icon": "icons/goblin.webp"
+  },
+  {
+    "id": "harpy",
+    "name": "Harpy",
+    "team": "minion",
+    "edition": "exp",
+    "ability": "Each night, choose 2 players: tomorrow, the 1st player is mad that the 2nd is evil, or one or both might die.",
+    "icon": "icons/harpy.webp"
+  },
+  {
+    "id": "marionette",
+    "name": "Marionette",
+    "team": "minion",
+    "edition": "exp",
+    "ability": "You think you are a good character, but you are not. The Demon knows who you are. [You neighbor the Demon]",
+    "icon": "icons/marionette.webp"
+  },
+  {
+    "id": "mezepheles",
+    "name": "Mezepheles",
+    "team": "minion",
+    "edition": "exp",
+    "ability": "You start knowing a secret word. The 1st good player to say this word becomes evil that night.",
+    "icon": "icons/mezepheles.webp"
+  },
+  {
+    "id": "organgrinder",
+    "name": "Organ Grinder",
+    "team": "minion",
+    "edition": "exp",
+    "ability": "All players keep their eyes closed when voting and the vote tally is secret. Each night, choose if you are drunk until dusk.",
+    "icon": "icons/organgrinder.webp"
+  },
+  {
+    "id": "psychopath",
+    "name": "Psychopath",
+    "team": "minion",
+    "edition": "exp",
+    "ability": "Each day, before nominations, you may publicly choose a player: they die. If executed, you only die if you lose roshambo.",
+    "icon": "icons/psychopath.webp"
+  },
+  {
+    "id": "summoner",
+    "name": "Summoner",
+    "team": "minion",
+    "edition": "exp",
+    "ability": "You get 3 bluffs. On the 3rd night, choose a player: they become an evil Demon of your choice. [No Demon]",
+    "icon": "icons/summoner.webp"
+  },
+  {
+    "id": "vizier",
+    "name": "Vizier",
+    "team": "minion",
+    "edition": "exp",
+    "ability": "All players know you are the Vizier. You cannot die during the day. If good voted, you may choose to execute immediately.",
+    "icon": "icons/vizier.webp"
+  },
+  {
+    "id": "widow",
+    "name": "Widow",
+    "team": "minion",
+    "edition": "exp",
+    "ability": "On your 1st night, look at the Grimoire & choose a player: they are poisoned. 1 good player knows a Widow is in play.",
+    "icon": "icons/widow.webp"
+  },
+  {
+    "id": "wizard",
+    "name": "Wizard",
+    "team": "minion",
+    "edition": "exp",
+    "ability": "Once per game, choose to make a wish. If granted, it might have a price & leave a clue as to its nature.",
+    "icon": "icons/wizard.webp"
+  },
+  {
+    "id": "wraith",
+    "name": "Wraith",
+    "team": "minion",
+    "edition": "exp",
+    "ability": "You may choose to open your eyes at night. You wake when other evil players do.",
+    "icon": "icons/wraith.webp"
+  },
+  {
+    "id": "xaan",
+    "name": "Xaan",
+    "team": "minion",
+    "edition": "exp",
+    "ability": "On night X, all Townsfolk are poisoned until dusk. [X Outsiders]",
+    "icon": "icons/xaan.webp"
+  },
+  {
+    "id": "alhadikhia",
+    "name": "Al-Hadikhia",
+    "team": "demon",
+    "edition": "exp",
+    "ability": "Each night*, you may choose 3 players (all players learn who): each silently chooses to live or die, but if all live, all die.",
+    "icon": "icons/alhadikhia.webp"
+  },
+  {
+    "id": "kazali",
+    "name": "Kazali",
+    "team": "demon",
+    "edition": "exp",
+    "ability": "Each night*, choose a player: they die. [You choose which players are which Minions. -? to +? Outsiders]",
+    "icon": "icons/kazali.webp"
+  },
+  {
+    "id": "legion",
+    "name": "Legion",
+    "team": "demon",
+    "edition": "exp",
+    "ability": "Each night*, a player might die. Executions fail if only evil voted. You register as a Minion too. [Most players are Legion]",
+    "icon": "icons/legion.webp"
+  },
+  {
+    "id": "leviathan",
+    "name": "Leviathan",
+    "team": "demon",
+    "edition": "exp",
+    "ability": "If more than 1 good player is executed, evil wins. All players know you are in play. After day 5, evil wins.",
+    "icon": "icons/leviathan.webp"
+  },
+  {
+    "id": "lilmonsta",
+    "name": "Lil' Monsta",
+    "team": "demon",
+    "edition": "exp",
+    "ability": "Each night, Minions choose who babysits Lil' Monsta & \"is the Demon\". Each night*, a player might die. [+1 Minion]",
+    "icon": "icons/lilmonsta.webp"
+  },
+  {
+    "id": "lleech",
+    "name": "Lleech",
+    "team": "demon",
+    "edition": "exp",
+    "ability": "Each night*, choose a player: they die. You start by choosing a player: they are poisoned. You die if & only if they are dead.",
+    "icon": "icons/lleech.webp"
+  },
+  {
+    "id": "lordoftyphon",
+    "name": "Lord of Typhon",
+    "team": "demon",
+    "edition": "exp",
+    "ability": "Each night*, choose a player: they die. [Evil characters are in a line. You are in the middle. +1 Minion. -? to +? Outsiders]",
+    "icon": "icons/lordoftyphon.webp"
+  },
+  {
+    "id": "ojo",
+    "name": "Ojo",
+    "team": "demon",
+    "edition": "exp",
+    "ability": "Each night*, choose a character: they die. If they are not in play, the Storyteller chooses who dies.",
+    "icon": "icons/ojo.webp"
+  },
+  {
+    "id": "riot",
+    "name": "Riot",
+    "team": "demon",
+    "edition": "exp",
+    "ability": "On day 3, Minions become Riot & nominees die but nominate an alive player immediately. This must happen.",
+    "icon": "icons/riot.webp"
+  },
+  {
+    "id": "yaggababble",
+    "name": "Yaggababble",
+    "team": "demon",
+    "edition": "exp",
+    "ability": "You start knowing a secret phrase. For each time you said it publicly today, a player might die.",
+    "icon": "icons/yaggababble.webp"
+  }
+]

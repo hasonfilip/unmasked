@@ -1,0 +1,22 @@
+# Unmasked + Cloudflare Tunnel. Run on the host (e.g. a Raspberry Pi):
+#   cp .env.example .env   # paste your tunnel token into .env
+#   docker compose up -d --build
+# See docs/deploy.md.
+services:
+  unmasked:
+    build: .
+    restart: unless-stopped
+    environment:
+      PORT: "8080"
+    # Reachable from the host itself only, for a quick local check (curl localhost:8080).
+    ports:
+      - "127.0.0.1:8080:8080"
+
+  tunnel:
+    image: cloudflare/cloudflared:latest
+    restart: unless-stopped
+    command: tunnel --no-autoupdate run
+    environment:
+      TUNNEL_TOKEN: ${TUNNEL_TOKEN:?set TUNNEL_TOKEN in .env}
+    depends_on:
+      - unmasked

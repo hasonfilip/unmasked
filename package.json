@@ -1,0 +1,17 @@
+{
+  "name": "unmasked",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Multiplayer deduction game on Blood on the Clocktower characters",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node server/index.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}

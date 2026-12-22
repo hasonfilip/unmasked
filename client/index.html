@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1f143a">
+<title>Unmasked</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%233a2566' stroke='%23e6d483' stroke-width='4'/%3E%3Cpath fill='%23f5ecd4' fill-rule='evenodd' d='M10 26c0-5 8-8 22-8s22 3 22 8c0 10-6 18-13 18-4 0-6-4-9-4s-5 4-9 4c-7 0-13-8-13-18zm8 3c2-3 7-4 10-1-2 4-7 5-10 1zm28 0c-2-3-7-4-10-1 2 4 7 5 10 1z'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Figtree:wght@400;500;600;700;800&family=DM+Mono:wght@500&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-mask" viewBox="0 0 64 64">
+    <path fill="currentColor" fill-rule="evenodd" d="M6 27c0-6 9-10 26-10s26 4 26 10c0 13-7 22-16 22-5 0-7-5-10-5s-5 5-10 5C13 49 6 40 6 27zm9 3c3-4 9-5 13-1-3 5-10 6-13 1zm34 0c-3-4-9-5-13-1 3 5 10 6 13 1z"/>
+  </symbol>
+</svg>
+<div id="conn" class="conn hidden" role="status">Reconnecting…</div>
+<div id="devbar" class="devbar hidden"></div>
+<div id="toasts" class="toasts" aria-live="polite"></div>
+
+<main id="app">
+
+  <!-- HOME -->
+  <section id="s-home" class="screen home hidden">
+    <div class="emblem big" aria-hidden="true"><svg><use href="#i-mask"/></svg></div>
+    <h1 class="wordmark">Unmasked</h1>
+    <p class="tagline">Clocktower characters. Everyone hides one. Ask, flip, unmask — last one standing wins.</p>
+    <label class="namefield">
+      <span class="lab">Your name</span>
+      <input id="home-name" class="field" maxlength="20" autocomplete="nickname" placeholder="Name">
+    </label>
+    <button id="btn-create" class="btn gold wide">Create a room</button>
+    <div class="divider"><span>or join one</span></div>
+    <div id="home-code" class="codeboxes" role="group" aria-label="Room code">
+      <input class="codebox" maxlength="1" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-label="Code letter 1">
+      <input class="codebox" maxlength="1" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-label="Code letter 2">
+      <input class="codebox" maxlength="1" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-label="Code letter 3">
+      <input class="codebox" maxlength="1" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-label="Code letter 4">
+    </div>
+    <button id="btn-join" class="btn outline wide">Join room</button>
+  </section>
+
+  <!-- LOBBY -->
+  <section id="s-lobby" class="screen lobby hidden">
+    <div class="lab center">Your room code</div>
+    <div id="lobby-code" class="codetiles"></div>
+    <button id="btn-copy-link" class="btn gold wide">Copy invite link</button>
+
+    <div class="sec-head"><span class="lab">Players</span><span id="lobby-count" class="mono muted small"></span></div>
+    <ul id="lobby-players" class="plist"></ul>
+
+    <div class="sec-head"><span class="lab">Settings</span><span id="lobby-host-note" class="small muted"></span></div>
+    <div class="settings">
+      <label class="set"><span class="lab">Mode</span>
+        <select id="set-mode" class="field" data-setting="mode">
+          <option value="ffa">Free-for-all</option>
+          <option value="ring">Ring</option>
+        </select>
+      </label>
+      <label class="set"><span class="lab">Board</span>
+        <select id="set-boardSize" class="field" data-setting="boardSize"></select>
+      </label>
+      <label class="set"><span class="lab">Characters</span>
+        <select id="set-pool" class="field" data-setting="pool">
+          <option value="all">All</option>
+          <option value="tb">Trouble Brewing</option>
+          <option value="bmr">Bad Moon Rising</option>
+          <option value="snv">Sects &amp; Violets</option>
+          <option value="exp">Experimental</option>
+        </select>
+      </label>
+      <label class="set"><span class="lab">Timer</span>
+        <select id="set-timer" class="field" data-setting="timer">
+          <option value="0">Off</option>
+          <option value="60">60 s</option>
+          <option value="90">90 s</option>
+          <option value="120">120 s</option>
+        </select>
+      </label>
+    </div>
+    <p id="mode-help" class="help"></p>
+
+    <button id="btn-start" class="btn gold wide">Start game</button>
+    <div id="lobby-wait" class="pending hidden" role="status"><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span><span id="lobby-wait-text"></span></div>
+    <div class="grow"></div>
+    <button class="btn outline wide" data-action="leave">Leave room</button>
+  </section>
+
+  <!-- GAME -->
+  <section id="s-game" class="screen game hidden">
+    <header class="topbar">
+      <div class="emblem small" aria-hidden="true"><svg><use href="#i-mask"/></svg></div>
+      <div class="title">Unmasked</div>
+      <div id="g-round" class="roundpill"></div>
+      <button class="xbtn" data-action="menu" aria-label="Table and leave">&times;</button>
+    </header>
+    <div id="g-pressure" class="pressure"></div>
+    <div id="g-out-banner" class="outbanner hidden" role="status"></div>
+    <div id="g-strip" class="strip" aria-label="Opponents"></div>
+    <div id="g-qchips" class="qchips"></div>
+    <div id="g-board" class="board" aria-label="Board"></div>
+
+    <div class="grow"></div>
+    <div class="loglink-wrap"><button id="g-loglink" class="loglink" data-action="to-log"></button></div>
+
+    <div id="g-dock" class="dock">
+      <!-- ask -->
+      <div id="a-ask" class="d d-ask hidden">
+        <div class="lab gold dock-lab"><span id="a-ask-label">Your turn — ask a yes/no question</span><span class="mono timer" data-timer></span></div>
+        <div class="row">
+          <input id="ask-input" class="field" maxlength="140" autocomplete="off" placeholder="Type your question…" aria-label="Your question">
+          <button id="btn-ask" class="btn gold">Ask</button>
+          <button class="btn red" data-action="guess">Guess</button>
+        </div>
+      </div>
+      <!-- answer alert (sheet dismissed) -->
+      <div id="a-alert" class="d hidden">
+        <button class="alert" data-action="open-answer">
+          <span class="alert-main"><span class="lab" id="a-alert-label">They asked</span><span class="q" id="a-alert-q"></span></span>
+          <span class="btn paper small">Answer</span>
+        </button>
+      </div>
+      <!-- waiting / info -->
+      <div id="a-wait" class="d hidden">
+        <div class="row">
+          <div class="pending" role="status"><span id="a-wait-dots" class="dots" aria-hidden="true"><i></i><i></i><i></i></span><span id="a-wait-text" class="pending-text"></span><span class="mono timer" data-timer></span></div>
+          <button id="a-wait-guess" class="btn red" data-action="guess">Guess</button>
+        </div>
+      </div>
+    </div>
+
+    <section id="g-log" class="log" aria-labelledby="log-title">
+      <div class="log-head"><h2 id="log-title" class="disp">Questions</h2><button class="btn outline small" data-action="to-top">Back to board &uarr;</button></div>
+      <div class="log-cols"><span>Them</span><span class="you">You</span></div>
+      <div id="g-log-body" class="thread"></div>
+    </section>
+  </section>
+
+  <!-- RESULTS -->
+  <section id="s-results" class="screen results hidden">
+    <div id="r-banner" class="banner-wrap"></div>
+    <p id="r-line" class="r-line"></p>
+    <div id="r-players" class="r-players"></div>
+    <div id="r-stats" class="stats"></div>
+    <div class="sec-head"><span class="lab">Eliminations</span></div>
+    <ol id="r-timeline" class="timeline"></ol>
+    <div class="sec-head"><span class="lab">Your favourites <span aria-hidden="true">❤️</span></span></div>
+    <div id="r-favs" class="favs"></div>
+    <div class="sec-head"><span class="lab">All questions</span><span class="small muted">double-tap to ❤️</span></div>
+    <div id="r-log" class="thread"></div>
+    <div class="r-actions">
+      <button id="btn-copy-results" class="btn gold wide">Copy results + favourites</button>
+      <div class="row2">
+        <button id="btn-rematch" class="btn outline">Rematch</button>
+        <button id="btn-to-lobby" class="btn outline">Lobby</button>
+      </div>
+      <div id="r-wait" class="pending hidden" role="status"><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span><span>Waiting for the host…</span></div>
+      <button class="btn ghost small" data-action="leave">Leave room</button>
+    </div>
+  </section>
+</main>
+
+<!-- sheets -->
+<div id="scrim" class="scrim hidden"></div>
+
+<div id="sh-answer" class="sheet hidden" role="dialog" aria-modal="true" aria-labelledby="ans-label">
+  <div class="grab" data-grab><span class="handle"></span><span class="grab-hint">Swipe down to keep making notes</span></div>
+  <div class="sh-row"><div id="ans-label" class="lab gold">They asked</div><div id="ans-count" class="mono muted small"></div></div>
+  <div id="ans-q" class="qbox"></div>
+  <div id="ans-me" class="mecard"></div>
+  <div class="yn">
+    <button class="btn yes disp" data-action="answer" data-value="yes">Yes</button>
+    <button class="btn no disp" data-action="answer" data-value="no">No</button>
+  </div>
+  <div class="row">
+    <input id="answer-input" class="field" maxlength="60" autocomplete="off" placeholder="Or type your own answer…" aria-label="Your own answer">
+    <button id="btn-answer-text" class="btn paper">Send</button>
+  </div>
+</div>
+
+<div id="sh-result" class="sheet hidden" role="dialog" aria-modal="true" aria-labelledby="res-label">
+  <div class="grab" data-grab><span class="handle"></span></div>
+  <div id="res-label" class="lab gold">You asked</div>
+  <div id="res-q" class="mybubble"></div>
+  <div class="lab">They answered</div>
+  <div id="res-answers" class="res-answers"></div>
+  <button class="btn gold wide" data-action="res-ok">OK</button>
+</div>
+
+<div id="sh-menu" class="sheet hidden" role="dialog" aria-modal="true" aria-labelledby="menu-label">
+  <div class="grab" data-grab><span class="handle"></span></div>
+  <div class="sh-row"><div id="menu-label" class="lab gold">Table</div><div id="menu-code" class="mono muted small"></div></div>
+  <ul id="menu-players" class="plist"></ul>
+  <div class="row2">
+    <button class="btn outline" data-action="close-sheet">Back to board</button>
+    <button class="btn red" data-action="leave">Leave game</button>
+  </div>
+</div>
+
+<div id="sh-guess" class="guess hidden" role="dialog" aria-modal="true" aria-labelledby="pk-title">
+  <div class="guess-col">
+    <div class="pk-top">
+      <button class="btn outline small" data-action="pk-close">Cancel</button>
+      <span id="pk-left" class="mono muted small"></span>
+    </div>
+    <h2 id="pk-title" class="disp who">Who is it?</h2>
+    <p id="pk-sub" class="pk-sub">One shot. Guess wrong and you're out.</p>
+    <div id="pk-opps" class="strip pk-opps"></div>
+    <div id="pk-grid" class="board pk-grid"></div>
+    <div class="grow"></div>
+    <div class="pk-bottom"><button id="pk-go" class="btn red wide" data-action="pk-go" disabled>Pick a character</button></div>
+  </div>
+</div>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>
