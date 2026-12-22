@@ -1,5 +1,7 @@
 # Unmasked
 
+<img src="client/brand/ccc-sleeve.png" alt="Community Created Content" width="220">
+
 A multiplayer deduction game played with [Blood on the Clocktower](https://bloodontheclocktower.com/) characters.
 
 Everyone is secretly dealt a character from a shared board. Ask yes/no questions, flip down
@@ -33,8 +35,7 @@ npm test
 Node 22+. One process serves the page and the WebSocket; rooms live in memory, no database.
 Add `?mock` to the URL to browse the screens with sample data and no server.
 
-Hosting on a Raspberry Pi behind a Cloudflare Tunnel: [docs/deploy.md](docs/deploy.md)
-(`compose.yaml`, token in `.env`).
+Deploying with Docker: [docs/deploy.md](docs/deploy.md).
 
 ## Character data
 
@@ -47,4 +48,5 @@ used under The Pandemonium Institute's Community Created Content Policy. Refresh
 
 Unofficial fan project, not affiliated with or endorsed by The Pandemonium Institute.
 Blood on the Clocktower, its characters, names, ability text and artwork belong to
-The Pandemonium Institute. Non-commercial; please keep it that way.
+The Pandemonium Institute. Non-commercial; please keep it that way. The Community Created Content
+logo is TPI's, shown as their [policy](https://bloodontheclocktower.com/pages/community-created-content-policy) asks.
