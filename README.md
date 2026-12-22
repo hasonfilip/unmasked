@@ -11,7 +11,7 @@ they're out; guess wrong and you are. Last one standing wins.
 ## Credit
 
 Unmasked is a multiplayer take on **[Guess Who? on the Clocktower](https://www.beardytas.com/guess-who/)**
-by **BeardyTas**, a 1v1 community game. Its core loop and much of its look and flow (the token board,
+by **[BeardyTas](https://beardytas.com)**, a 1v1 community game. Its core loop and much of its look and flow (the token board,
 the answer sheet, the one-shot guess, the questions log and favourites) come from there. Go play
 the original.
 
